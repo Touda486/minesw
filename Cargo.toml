@@ -1,0 +1,23 @@
+[package]
+name = "minesw"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+base64 = "0.22.1"
+getrandom = { version = "0.3.4", features = ["wasm_js"] }
+postcard = { version = "1.1.3", features = ["alloc"] }
+rand = { version = "0.9", default-features = false, features = ["small_rng"] }
+serde = { version = "1.0", features = ["derive"] }
+wasm-bindgen = "0.2"
+web-sys = { version = "0.3", features = [
+  "Window",
+  "Document",
+  "Storage",
+  "HtmlCanvasElement",
+  "HtmlImageElement",
+  "CanvasRenderingContext2d"
+]}

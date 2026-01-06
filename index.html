@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minesweeper</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="controls">
+        <div class="control-group">
+          <label for="width">Width</label>
+          <input id="width" type="number" min="5" max="100" value="100" />
+        </div>
+
+        <div class="control-group">
+          <label for="height">Height</label>
+          <input id="height" type="number" min="5" max="50" value="50" />
+        </div>
+
+        <div class="control-group">
+          <label for="bomb">Bomb</label>
+          <input id="bomb" type="number" min="1" value="1000" />
+        </div>
+
+        <button id="start" class="start-button">Start</button>
+      </div>
+      <div class="canvas-wrapper">
+        <canvas id="canvas"></canvas>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
